@@ -1,48 +1,59 @@
 {
-  "breaking": [],
+  "breaking": [
+    {
+      "source": "NDTV",
+      "title": "Tata Sons Board Meeting LIVE Updates: Crucial Meeting To Discuss IPO Roadmap, N Chandrasekaran Reappointment, Noel Tata's Plan",
+      "link": "https://www.ndtv.com/business-news/tata-sons-board-meeting-live-updates-crucial-meeting-to-discuss-ipo-roadmap-n-chandrasekaran-reappointment-noel-tatas-plan-12394434#publisher=newsstand"
+    },
+    {
+      "source": "NDTV",
+      "title": "Delimitation Bill LIVE Updates: MPs To Vote In Favour, Against Of Centre's Delimitation Bill In Lok Sabha Today",
+      "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-today-parliament-special-session-discussion-pm-modi-rahul-gandhi-bjp-congress-reactions-delimitation-latest-news-12394349#publisher=newsstand"
+    }
+  ],
   "news": {
     "BBC": [
       {
-        "title": "DWP deploys extra staff with services still offline after cyber attack",
-        "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+        "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+        "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Government to unveil 'once-in-a-generation' curriculum overhaul in England",
+        "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
         "link": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss"
       },
       {
+        "title": "DWP deploys extra staff with services still offline after cyber attack",
+        "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+      },
+      {
         "title": "Man charged with 16-year-old girl's murder",
         "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-        "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-        "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss"
       }
     ],
     "AlJazeera": [
       {
-        "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-        "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
+        "title": "Israel to seek death penalty for Palestinian in first case under new law",
+        "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss"
       },
       {
-        "title": "Egypt football fans pay tribute to victims of road tragedy",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss"
+        "title": "ICE agent drags man out of shop, sprays people trying to intervene",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss"
       },
       {
-        "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss"
+        "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss"
       },
       {
-        "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
-        "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss"
+        "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+        "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss"
       },
       {
-        "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-        "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss"
+        "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
+        "link": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss"
       }
     ],
     "Reuters": [],
@@ -70,28 +81,40 @@
     ],
     "Dawn": [
       {
-        "title": "Rana Sana urges consensus on new provinces referendum, says 'disputed' exercise will not benefit country",
-        "link": "https://www.dawn.com/news/2047903/rana-sana-urges-consensus-on-new-provinces-referendum-says-disputed-exercise-will-not-benefit-country"
+        "title": "Zeeshan comes back after conquering ‘final frontier’",
+        "link": "https://www.dawn.com/news/2048019/zeeshan-comes-back-after-conquering-final-frontier"
       },
       {
-        "title": "11 coal miners killed by armed men in Balochistan's Kohlu: police",
-        "link": "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police"
+        "title": "PML-N to give its stance on new units ‘at right time’",
+        "link": "https://www.dawn.com/news/2048018/pml-n-to-give-its-stance-on-new-units-at-right-time"
       },
       {
-        "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut Zeeshan Ali begins journey back to Earth",
-        "link": "https://www.dawn.com/news/2047916/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-zeeshan-ali-begins-journey-back-to-earth"
+        "title": "President summons NA session tomorrow",
+        "link": "https://www.dawn.com/news/2048016/president-summons-na-session-tomorrow"
       },
       {
-        "title": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
-        "link": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr"
+        "title": "Jamaat joins Balochistan cabinet",
+        "link": "https://www.dawn.com/news/2048020/jamaat-joins-balochistan-cabinet"
       },
       {
-        "title": "PIA plans to place single largest aircraft order in Pakistan's history: CEO",
-        "link": "https://www.dawn.com/news/2047899/pia-plans-to-place-single-largest-aircraft-order-in-pakistans-history-ceo"
+        "title": "Ulema back birth spacing to tackle economic pressure",
+        "link": "https://www.dawn.com/news/2048011/ulema-back-birth-spacing-to-tackle-economic-pressure"
       }
     ],
     "APNews": [],
     "NYTimes": [
+      {
+        "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+        "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
+      },
+      {
+        "title": "Turnout reaches levels rarely seen in 50 years.",
+        "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout"
+      },
+      {
+        "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
+        "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
+      },
       {
         "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
         "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
@@ -99,84 +122,72 @@
       {
         "title": "Mover’s Remorse: Conservatives Rethink Leaving California for Texas",
         "link": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html"
-      },
-      {
-        "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-        "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html"
-      },
-      {
-        "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-        "link": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
-      },
-      {
-        "title": "Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’",
-        "link": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
       }
     ],
     "MiddleEastEye": [
       {
-        "title": "Saudi-led coalition says it downed three cruise missiles, drone launched by Houthis",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-three-cruise-missiles-drone-launched"
+        "title": "Palestinians of Jordan Valley vow to remain after Israeli bulldozers raze homes",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinians-jordan-valley-vow-remain-after-israeli-bulldozers-raze"
       },
       {
-        "title": "Israeli drone strikes injure five Palestinians in Gaza",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strikes-injure-five-palestinians-one-critically"
+        "title": "Trump says 'it's possible' Iran had access to Starlink services despite denials from SpaceX, Pentagon",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-its-possible-iran-had-access-starlink-services-despite"
       },
       {
-        "title": "Houthis say Saudi-led coalition launched 100 air attacks in Yemen in 24 hours",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-launched-100-air-attacks-yemen-24-hours"
+        "title": "US, Israel celebrate Spain’s right-wing, conservative win in general elections",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-celebrate-spains-right-wing-conservative-win-general-elections"
       },
       {
-        "title": "Ahmad Tibi withdraws signature from 7 October inquiry bill over Hamas wording, report says",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/ahmad-tibi-withdraws-signature-7-october-inquiry-bill-over-hamas-wording"
+        "title": "Eisenkot and Netanyahu meet to discuss Israel's unity government",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-and-netanyahu-meet-discuss-israels-unity-government"
       },
       {
-        "title": "Ahmad Tibi withdraws signature from 7 October inquiry bill over Hamas wording, report says",
-        "link": "https://www.middleeasteye.net/news/ahmad-tibi-withdraws-signature-7-october-inquiry-bill-over-hamas-wording-report-says"
+        "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-deployment-experimental-force-disarm-hamas-gaza"
       }
     ],
     "GeoTV": [
       {
-        "title": "See Harry Styles fan fall from second tier at Marvel Stadium",
-        "link": "https://www.geo.tv/latest/693146-see-harry-styles-fan-fall-from-second-tier-at-marvel-stadium"
+        "title": "Jaclyn Smith on being labelled a sex symbol on 'Charlie's Angels'",
+        "link": "https://www.geo.tv/latest/693158-jaclyn-smith-on-being-labelled-a-sex-symbol-on-charlies-angels"
       },
       {
-        "title": "Meghan Markle turns to another big discount amid fierce festive shopping race",
-        "link": "https://www.geo.tv/latest/693141-meghan-markle-turns-to-another-big-discount-amid-fierce-festive-shopping-race"
+        "title": "Clint Eastwood's children are telling him to stop working at 96",
+        "link": "https://www.geo.tv/latest/693157-clint-eastwoods-children-are-telling-him-to-stop-working-at-96"
       },
       {
-        "title": "Britney Spears has 'accepted' that she'll 'never be with another man again'",
-        "link": "https://www.geo.tv/latest/693144-britney-spears-has-accepted-that-shell-never-be-with-another-man-again"
+        "title": "Kate Flannery reveals secret fling with member of The Monkees",
+        "link": "https://www.geo.tv/latest/693156-kate-flannery-reveals-secret-fling-with-member-of-the-monkees"
       },
       {
-        "title": "Prince Aurèle and Princess Estelle welcome first baby with beautiful name",
-        "link": "https://www.geo.tv/latest/693140-prince-aurle-and-princess-estelle-welcome-first-baby-with-beautiful-name"
+        "title": "Leonardo DiCaprio said no to Cliff Booth. Here's why",
+        "link": "https://www.geo.tv/latest/693154-leonardo-dicaprio-said-no-to-cliff-booth-heres-why"
       },
       {
-        "title": "Marvin Humes challenges toxic masculinity with his parenting approach",
-        "link": "https://www.geo.tv/latest/693121-marvin-humes-challenges-toxic-masculinity-with-his-parenting-approach"
+        "title": "Britney Spears steps out for rare dinner in New York with son Sean Preston",
+        "link": "https://www.geo.tv/latest/693152-britney-spears-steps-out-for-rare-dinner-in-new-york-with-son-sean-preston"
       }
     ],
     "NDTV": [
       {
-        "title": "After Decades Of Defiance, The South Finds A New Path Through Delimitation",
-        "link": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-south-was-a-hurdle-south-is-now-solution-how-needle-moved-on-delimitation-12390412#publisher=newsstand"
+        "title": "'Blackwell Will Be Obsolete': Trump Teases 2 New Nvidia Chips, Backs Jensen Huang",
+        "link": "https://www.ndtv.com/world-news/blackwell-will-be-obsolete-trump-teases-2-new-nvidia-chips-backs-jensen-huang-12394516#publisher=newsstand"
       },
       {
-        "title": "Delimitation Bill Highlights: INDIA Bloc Fails To Convince DMK, Sharad Pawar On Delimitation",
-        "link": "https://www.ndtv.com/india-news/delimitation-rahul-gandhi-mk-stalin-dmk-pm-modi-live-updates-mallikarjun-kharge-to-meet-mk-stalin-sharad-pawar-ahead-of-parliament-session-12391291#publisher=newsstand"
+        "title": "Tata Sons Board Meeting LIVE Updates: Crucial Meeting To Discuss IPO Roadmap, N Chandrasekaran Reappointment, Noel Tata's Plan",
+        "link": "https://www.ndtv.com/business-news/tata-sons-board-meeting-live-updates-crucial-meeting-to-discuss-ipo-roadmap-n-chandrasekaran-reappointment-noel-tatas-plan-12394434#publisher=newsstand"
       },
       {
-        "title": "\"Patently False\": SpaceX Denies Report Of Iran Using Starlink Against US",
-        "link": "https://www.ndtv.com/world-news/patently-false-spacex-denies-report-of-iran-using-starlink-against-us-12393810#publisher=newsstand"
+        "title": "Spain Prime Minister Pedro Sanchez Ousted After 8 Years In Power",
+        "link": "https://www.ndtv.com/world-news/spain-elections-spain-prime-minister-pedro-sanchez-ousted-after-8-years-in-power-12394440#publisher=newsstand"
       },
       {
-        "title": "Hectic Politics In Bengal, Delhi Over 20 MPs' Role In Delimitation Bill",
-        "link": "https://www.ndtv.com/india-news/hectic-politics-in-bengal-delhi-over-20-mps-role-in-delimitation-bill-12393796#publisher=newsstand"
+        "title": "Delimitation Bill LIVE Updates: MPs To Vote In Favour, Against Of Centre's Delimitation Bill In Lok Sabha Today",
+        "link": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-today-parliament-special-session-discussion-pm-modi-rahul-gandhi-bjp-congress-reactions-delimitation-latest-news-12394349#publisher=newsstand"
       },
       {
-        "title": "Lok Sabha May Get Bigger But Rajya Sabha Won't. What This Means",
-        "link": "https://www.ndtv.com/india-news/delimitation-lok-sabha-may-get-bigger-but-rajya-sabha-wont-what-this-means-12393745#publisher=newsstand"
+        "title": "Noel Tata vs Chandrasekaran, Tata Sons Board Meeting Today: IPO, Chairman Reappointment Among 5 Key Issues Before Board Today",
+        "link": "https://www.ndtv.com/business-news/tata-sons-board-meeting-today-november-30-ipo-noel-tatas-plan-n-chandrasekaran-reappointment-sp-group-among-5-key-issues-before-board-today-12394386#publisher=newsstand"
       }
     ],
     "TheGuardian": [
@@ -202,5 +213,5 @@
       }
     ]
   },
-  "last_updated": "2026-11-29 22:41 UTC"
+  "last_updated": "2026-11-30 03:43 UTC"
 }
