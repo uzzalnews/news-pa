@@ -1,48 +1,54 @@
 {
-  "breaking": [],
+  "breaking": [
+    {
+      "source": "AlJazeera",
+      "title": "Newcastle vs Manchester United LIVE: Premier League",
+      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/2/newcastle-vs-manchester-united-live-premier-league?traffic_source=rss"
+    }
+  ],
   "news": {
     "BBC": [
       {
-        "title": "Channel 4 drops Huw Edwards documentary after backlash",
+        "title": "Decision on Rosebank oil field likely to be pushed into next year",
+        "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Rubio warns Ukraine war risks spreading into other countries",
+        "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Open second bank account in case of cyber shutdown, AI minister advises",
+        "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
         "link": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
-        "link": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Suspicious package investigated at RAF Molesworth",
-        "link": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "The extraordinary life of an icon of British cinema",
-        "link": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss"
+        "title": "Watch: Questions remain after Channel 4 'pause' Huw Edwards documentary",
+        "link": "https://www.bbc.co.uk/news/videos/cq23jez05yx3o?at_medium=RSS&at_campaign=rss"
       }
     ],
     "AlJazeera": [
       {
-        "title": "Warren Buffett, legendary US businessman, passes away at age 96",
-        "link": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss"
+        "title": "Will condemnation of Israeli settler attacks change anything?",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/2/will-condemnation-of-israeli-settler-attacks-change-anything-2?traffic_source=rss"
       },
       {
-        "title": "Yemeni government forces attack Houthi-held territory as battles spread",
-        "link": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss"
+        "title": "US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
+        "link": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss"
       },
       {
-        "title": "Newcastle vs Manchester United: Premier League – teams, prediction, lineups",
-        "link": "https://www.aljazeera.com/sports/2026/12/1/newcastle-vs-manchester-united-premier-league-teams?traffic_source=rss"
+        "title": "Who is Naftali Bennett, and why is he key to Eisenkot’s bid to lead Israel?",
+        "link": "https://www.aljazeera.com/news/2026/12/2/who-is-naftali-bennett-and-why-is-he-key-to-eisenkots-bid-to-lead-israel?traffic_source=rss"
       },
       {
-        "title": "What would it take for Palestinians to vote before September 2027?",
-        "link": "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027?traffic_source=rss"
+        "title": "Newcastle vs Manchester United LIVE: Premier League",
+        "link": "https://www.aljazeera.com/sports/liveblog/2026/12/2/newcastle-vs-manchester-united-live-premier-league?traffic_source=rss"
       },
       {
-        "title": "El Salvador holds second mass trial for hundreds of suspected gang members",
-        "link": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss"
+        "title": "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art",
+        "link": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/2/witnessing-the-wounds-war-survivors-in-lebanon-and-iraq-heal-through-art?traffic_source=rss"
       }
     ],
     "Reuters": [],
@@ -70,116 +76,124 @@
     ],
     "Dawn": [
       {
-        "title": "Pakistan, Russia call for ensuring Afghan soil not used by terrorist groups",
-        "link": "https://www.dawn.com/news/2048306/pakistan-russia-call-for-ensuring-afghan-soil-not-used-by-terrorist-groups"
+        "title": "Pakistan, Russia aim to achieve $5bn in bilateral trade by 2030",
+        "link": "https://www.dawn.com/news/2048512/pakistan-russia-aim-to-achieve-5bn-in-bilateral-trade-by-2030"
       },
       {
-        "title": "Govt reduces diesel price by Re1 per litre, keeps petrol price unchanged",
-        "link": "https://www.dawn.com/news/2048352/govt-reduces-diesel-price-by-re1-per-litre-keeps-petrol-price-unchanged"
+        "title": "Govt increases petrol price by Rs2 per litre, keeps diesel price unchanged",
+        "link": "https://www.dawn.com/news/2048567/govt-increases-petrol-price-by-rs2-per-litre-keeps-diesel-price-unchanged"
       },
       {
-        "title": "Naqvi calls for cricket to be kept clear of India-Pakistan tensions",
-        "link": "https://www.dawn.com/news/2048356/naqvi-calls-for-cricket-to-be-kept-clear-of-india-pakistan-tensions"
+        "title": "Bill for forcing release of more Epstein files heads to Trump's desk after US Senate passage",
+        "link": "https://www.dawn.com/news/2048570/bill-for-forcing-release-of-more-epstein-files-heads-to-trumps-desk-after-us-senate-passage"
       },
       {
-        "title": "Chuck Schumer defeats leftist challenge to lead US Senate Democrats",
-        "link": "https://www.dawn.com/news/2048358/chuck-schumer-defeats-leftist-challenge-to-lead-us-senate-democrats"
+        "title": "Israel dismantles 6 West Bank settler outposts after wave of attacks on churches",
+        "link": "https://www.dawn.com/news/2048563/israel-dismantles-6-west-bank-settler-outposts-after-wave-of-attacks-on-churches"
       },
       {
-        "title": "NA echoes with voices condemning sealing of Fazl’s Islamabad residence",
-        "link": "https://www.dawn.com/news/2048344/na-echoes-with-voices-condemning-sealing-of-fazls-islamabad-residence"
+        "title": "Islamabad district administration bans sale of antibiotics sans prescription",
+        "link": "https://www.dawn.com/news/2048566/islamabad-district-administration-bans-sale-of-antibiotics-sans-prescription"
       }
     ],
     "APNews": [],
     "NYTimes": [
       {
-        "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
-        "link": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html"
+        "title": "Tracking Assault Weapons Bans Across the Country as Court Battles Continue",
+        "link": "https://www.nytimes.com/2026/09/19/us/politics/assault-weapons-bans-court-cases.html"
+      },
+      {
+        "title": "How The New York Times Covers Supreme Court Arguments",
+        "link": "https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html"
+      },
+      {
+        "title": "Independent Scientists Find No Lead Contamination After Iowa Army Blast",
+        "link": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html"
       },
       {
         "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
         "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
       },
       {
-        "title": "Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen",
-        "link": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html"
-      },
-      {
-        "title": "Playing the Inside Game, Schumer Returns as Majority Leader",
-        "link": "https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html"
-      },
-      {
-        "title": "The 10 Best Books of 2026",
-        "link": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html"
+        "title": "At a Lunch With Warren Buffett, Lessons About Index Funds",
+        "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html"
       }
     ],
     "MiddleEastEye": [
       {
-        "title": "Trump supports Iraqi PM’s disarmament",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-supports-iraqi-pms-disarmament"
+        "title": "US rights group calls for hate crime probe after two Texas mosques torched",
+        "link": "https://www.middleeasteye.net/news/rights-group-calls-hate-crime-probe-after-two-texas-mosques-torched"
       },
       {
-        "title": "Trump greenlights F-35 jets to Turkey after it agrees to give up S-400",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-greenlights-f-35-jets-turkey-after-it-agrees-give-s-400"
+        "title": "Iran's military chief: Regional infrastructure will be destroyed if Iran's energy facilities are hit",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-military-chief-iran-will-destroy-regional-infrastructure-if-its"
       },
       {
-        "title": "Trump greenlights F-35 jets to Turkey after it agrees to give up S-400",
-        "link": "https://www.middleeasteye.net/news/trump-sell-f-35-jets-turkey-after-it-agreed-give-s-400"
+        "title": "Rubio sidesteps criticism of UAE-RSF ties as US-formed Sudan mediation group unravels",
+        "link": "https://www.middleeasteye.net/news/rubio-sidesteps-criticism-uae-rsf-ties-us-formed-sudan-mediation-group-unravels"
       },
       {
-        "title": "Saudi Arabia, Qatar, Egypt, Jordan, Kuwait, France condemn Israeli settler attacks on Palestinians",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-qatar-egypt-jordan-kuwait-france-condemn-israeli-settler"
+        "title": "Israeli settlers arrested for 'Jewish terrorism' released, Israeli media reports",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-arrested-jewish-terrorism-released-israeli-media"
       },
       {
-        "title": "Fuel shortages threaten 'life saving operations' in Gaza, says WHO chief",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/fuel-shortages-threaten-life-saving-operations-gaza-says-who-chief"
+        "title": "Michael Caine: The cockney star who stood up for the Palestinian children of Gaza",
+        "link": "https://www.middleeasteye.net/news/michael-caine-cockney-who-stood-palestinian-children-gaza"
       }
     ],
     "GeoTV": [
       {
-        "title": "Warren Buffett, legendary investor who built Berkshire Hathaway, dies at 96",
-        "link": "https://www.geo.tv/latest/693440-warren-buffett-legendary-investor-who-built-berkshire-hathaway-dies-at-96"
+        "title": "Epstein files bill passed by Senate: Will Trump sign it, what happens next?",
+        "link": "https://www.geo.tv/latest/693572-epstein-files-bill-passed-by-senate-will-trump-sign-it-what-happens-next"
       },
       {
-        "title": "UK emergency services respond to suspicious package at US-Nato air base",
-        "link": "https://www.geo.tv/latest/693429-uk-emergency-services-respond-to-suspicious-package-at-us-nato-air-base"
+        "title": "Zendaya reveals how Robert Pattinson kept 'James Bond' role secret",
+        "link": "https://www.geo.tv/latest/693571-zendaya-reveals-how-robert-pattinson-kept-james-bond-role-secret"
       },
       {
-        "title": "Demi Lovato reveals having crush on man inside the Barney suit",
-        "link": "https://www.geo.tv/latest/693425-demi-lovato-reveals-she-had-a-crush-on-the-man-inside-the-barney-suit"
+        "title": "Olivia Rodrigo makes major record with 'yspsfagsil' in Spotify Wrapped 2026",
+        "link": "https://www.geo.tv/latest/693564-olivia-rodrigo"
       },
       {
-        "title": "David Harbour reveals Netflix spy series with Millie Bobby Brown",
-        "link": "https://www.geo.tv/latest/693421-david-harbour-reveals-netflix-spy-series-with-millie-bobby-brown"
+        "title": "How to get Spotify wrapped: Here's everything to know",
+        "link": "https://www.geo.tv/latest/693570-how-to-get-spotify-wrapped-heres-everything-to-know"
       },
       {
-        "title": "Timothee Chalamet shares unusual Thanksgiving confession with Kylie Jenner",
-        "link": "https://www.geo.tv/latest/693424-timothee-chalamet-shares-unusual-thanksgiving-confession-with-kylie-jenner"
+        "title": "England watched Australia for ball-tampering in 2017/18 Ashes, says Farbrace",
+        "link": "https://www.geo.tv/latest/693566-england-watched-australia-for-ball-tampering-in-201718-ashes-farbrace"
       }
     ],
     "NDTV": [
       {
-        "title": "Canada's Mark Carney Says Hackers Breached Some Government Data",
-        "link": "https://www.ndtv.com/world-news/canadas-mark-carney-says-hackers-breached-some-government-data-12404400#publisher=newsstand"
+        "title": "'Rights Can't Depend On Preferences Of Electoral Majority': Chief Justice",
+        "link": "https://www.ndtv.com/india-news/rights-cant-depend-on-preferences-of-electoral-majority-chief-justice-12409145#publisher=newsstand"
       },
       {
-        "title": "\"Big Day For Nari Shakti\": PM Modi On Delimitation Success, Women MPs Cheer",
-        "link": "https://www.ndtv.com/india-news/lok-sabha-clears-delimitation-bill-pm-modis-walk-of-victory-with-women-mps-after-delimitation-bill-clears-lok-sabha-12403375#publisher=newsstand"
+        "title": "Delimitation Bill Debate | \"Biggest Decision On Women Empowerment After Independence\": PM Modi Top Quotes",
+        "link": "https://www.ndtv.com/india-news/rajya-sabha-delimitation-bill-debate-biggest-decision-on-women-empowerment-after-independence-pm-modi-top-quotes-12407815#publisher=newsstand"
       },
       {
-        "title": "Amid Cross-Voting Buzz During Delimitation Vote, A Lalu Yadav Family Subplot",
-        "link": "https://www.ndtv.com/india-news/amid-cross-voting-buzz-during-delimitation-vote-a-lalu-yadav-family-subplot-12404057#publisher=newsstand"
+        "title": "School Student Among 11 Killed After Tanker Overturns On Auto In Jharkhand",
+        "link": "https://www.ndtv.com/india-news/school-student-among-11-killed-after-tanker-overturns-on-auto-in-jharkhand-12409077#publisher=newsstand"
       },
       {
-        "title": "\"Suspicious Package\" Reported At UK Air Base Used By US",
-        "link": "https://www.ndtv.com/world-news/uk-reports-suspicious-package-at-us-used-air-base-12404357#publisher=newsstand"
+        "title": "Students, Activist Groups Hold Protests In Ahmedabad Against Delimitation",
+        "link": "https://www.ndtv.com/india-news/students-activist-groups-hold-protests-in-ahmedabad-against-delimitation-12409056#publisher=newsstand"
       },
       {
-        "title": "\"Defeat For Democracy\": Shashi Tharoor Slams Centre As Delimitation Bill Passes",
-        "link": "https://www.ndtv.com/india-news/shashi-tharoor-slams-centre-as-delimitation-bill-passes-12404286#publisher=newsstand"
+        "title": "Why Congress Opposed Delimitation: PM Modi Gives 'Shah Bano' Example",
+        "link": "https://www.ndtv.com/india-news/delimitation-speech-in-rajya-sabha-pm-modi-invokes-shah-bano-to-call-congress-anti-women-12408581#publisher=newsstand"
       }
     ],
     "TheGuardian": [
+      {
+        "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+        "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
+      },
+      {
+        "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+        "link": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera"
+      },
       {
         "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
         "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
@@ -191,16 +205,8 @@
       {
         "title": "‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record",
         "link": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general"
-      },
-      {
-        "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-        "link": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway"
-      },
-      {
-        "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-        "link": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon"
       }
     ]
   },
-  "last_updated": "2026-12-01 23:40 UTC"
+  "last_updated": "2026-12-02 18:30 UTC"
 }
