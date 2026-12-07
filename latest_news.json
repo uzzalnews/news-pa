@@ -1,7 +1,25 @@
 {
-  "breaking": [],
+  "breaking": [
+    {
+      "source": "NDTV",
+      "title": "Stock Market LIVE Updates, Sensex Today: Sensex Opens Flat Amid Weak Global Cues",
+      "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-7-december-us-iran-war-oil-prices-12427096#publisher=newsstand"
+    }
+  ],
   "news": {
     "BBC": [
+      {
+        "title": "Hospital bosses given one month to draw up plans to end corridor care",
+        "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Eisenkot says he's ready to form Israeli government",
+        "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
+        "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
+      },
       {
         "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
         "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
@@ -9,40 +27,28 @@
       {
         "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
         "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Business secretary warns against laws to slow AI development",
-        "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Police probe part of Lucy Letby investigation",
-        "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Two men arrested after girl dies crossing Channel",
-        "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss"
       }
     ],
     "AlJazeera": [
       {
-        "title": "Qatar PM says Middle East security must come from within the region",
-        "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss"
+        "title": "US admits F-16 shot down by ‘friendly fire’",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss"
       },
       {
-        "title": "Qatar’s PM says ending violence against Palestinians is a priority",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss"
+        "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss"
       },
       {
-        "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-        "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss"
+        "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+        "link": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss"
       },
       {
-        "title": "Five children killed as landslide buries family home in Ecuador",
-        "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
+        "title": "Death toll in central Nigeria village attacks rises to 98",
+        "link": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss"
       },
       {
-        "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss"
+        "title": "American detained by Israel, US Embassy refused to help",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss"
       }
     ],
     "Reuters": [],
@@ -70,28 +76,40 @@
     ],
     "Dawn": [
       {
-        "title": "'RAW was the mastermind': Naqvi says India behind attack on Reko Diq mining project camp",
-        "link": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp"
+        "title": "US, Pakistan to resume dialogue after a decade",
+        "link": "https://www.dawn.com/news/2049530/us-pakistan-to-resume-dialogue-after-a-decade"
       },
       {
-        "title": "CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security",
-        "link": "https://www.dawn.com/news/2049420/cdf-meets-german-fm-pledges-to-strengthen-bilateral-cooperation-in-defence-security"
+        "title": "Eisenkot announces new Israeli govt, set to unseat Netanyahu",
+        "link": "https://www.dawn.com/news/2049521/eisenkot-announces-new-israeli-govt-set-to-unseat-netanyahu"
       },
       {
-        "title": "Sit-ins in AJK's Poonch end after 6 months",
-        "link": "https://www.dawn.com/news/2049439/sit-ins-in-ajks-poonch-end-after-6-months"
+        "title": "PTI to contest Punjab LG polls despite reservations",
+        "link": "https://www.dawn.com/news/2049532/pti-to-contest-punjab-lg-polls-despite-reservations"
       },
       {
-        "title": "Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack",
-        "link": "https://www.dawn.com/news/2049413/pakistan-conveys-deepest-condolences-over-deaths-of-3-foreigners-in-reko-diq-camp-attack"
+        "title": "Sindh will remain one, thousands pledge on Sindhi Culture Day",
+        "link": "https://www.dawn.com/news/2049496/sindh-will-remain-one-thousands-pledge-on-sindhi-culture-day"
       },
       {
-        "title": "Two routes reopen, several remain closed in Karachi as Sindhi Culture Day rallies end",
-        "link": "https://www.dawn.com/news/2049412/two-routes-reopen-several-remain-closed-in-karachi-as-sindhi-culture-day-rallies-end"
+        "title": "Dhaka-Delhi tensions deepen over Ganges treaty, Hasina’s return",
+        "link": "https://www.dawn.com/news/2049518/dhaka-delhi-tensions-deepen-over-ganges-treaty-hasinas-return"
       }
     ],
     "APNews": [],
     "NYTimes": [
+      {
+        "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+        "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html"
+      },
+      {
+        "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+        "link": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html"
+      },
+      {
+        "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+        "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
+      },
       {
         "title": "Here are 5 things to know about Gadi Eisenkot.",
         "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot"
@@ -99,84 +117,72 @@
       {
         "title": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
         "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html"
-      },
-      {
-        "title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
-        "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html"
-      },
-      {
-        "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
-        "link": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html"
-      },
-      {
-        "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
-        "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html"
       }
     ],
     "MiddleEastEye": [
       {
-        "title": "Saudi-led coalition says Houthis attacked Farasan power plant",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthis-attacked-farasan-power-plant"
+        "title": "'NPT places no limit on Uranium enrichment': Iran reacts to UN chief's Doha remarks",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/npt-places-no-limit-uranium-enrichment-iran-reacts-un-chiefs-doha"
       },
       {
-        "title": "Israeli politicians react after Eisenkot's announcement of new Israeli government",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-politicians-react-after-eisenkots-announcement-new-israeli"
+        "title": "Next Congress will work immediately to end Trump's Iran war, Democrats say",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/next-congress-will-work-immediately-end-trumps-iran-war-democrats-say"
       },
       {
-        "title": "Israeli president wishes Eisenkot success",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-president-wishes-eisenkot-success"
+        "title": "Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-carried-out-128-attacks-seven-governorates-houthis"
       },
       {
-        "title": "Israel’s Lapid pledges to ‘do everything we can’ to help Eisenkot",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-lapid-pledges-do-everything-we-can-help-eisenkot"
+        "title": "Aragchi: Tehran open to dialogue, Netanyahu 'too small' to demand Iran's fall",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/aragchi-says-netanyahu-too-small-demand-fall-iranian-government"
       },
       {
-        "title": "F-16 jet went down after 'incorrect targeting' by friendly aircraft, US military says",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/f-16-jet-went-down-after-incorrect-targeting-friendly-aircraft-us"
+        "title": "Jerusalem resident beaten as Israeli forces, settlers continue West Bank raids",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/jerusalem-resident-beaten-israeli-forces-settlers-continue-west-bank"
       }
     ],
     "GeoTV": [
       {
-        "title": "Russell Brand's wife shares daughter's prison message for father",
-        "link": "https://www.geo.tv/latest/694099-russell-brands-wife-shares-daughters-prison-message-for-father"
+        "title": "Kylie Kelce reacts to 'Dancing With the Stars' rumours: 'Ridiculous'",
+        "link": "https://www.geo.tv/latest/694104-kylie-kelce-reacts-to-dancing-with-the-stars-rumours-ridiculous"
       },
       {
-        "title": "F-16 jet downed by friendly fire after 'incorrect targeting', says US military",
-        "link": "https://www.geo.tv/latest/694092-f-16-jet-downed-by-friendly-fire-after-incorrect-targeting-us-military-findings-reveal"
+        "title": "Tinashe reacts to Grammy nominations for first time",
+        "link": "https://www.geo.tv/latest/694102-tinashe-reacts-to"
       },
       {
-        "title": "Pakistan calls for accountability, religious freedom on Babri Masjid demolition anniversary",
-        "link": "https://www.geo.tv/latest/694091-pakistan-urges-global-action-to-protect-minorities-in-india-on-babri-masjid-demolition-anniversary"
+        "title": "Eisenkot moves to unseat Netanyahu as Israel braces for crucial confidence vote",
+        "link": "https://www.geo.tv/latest/694103-eisenkot-moves-to-unseat-netanyahu-as-israel-faces-crucial-confidence-vote"
       },
       {
-        "title": "Jesse Eisenberg takes aim at former co-star: 'Complete blowhard'",
-        "link": "https://www.geo.tv/latest/694090-jesse-eisenberg-takes-aim-at-former-co-star-complete-blowhard"
+        "title": "Shawn Levy on directing Robin Williams months before his death",
+        "link": "https://www.geo.tv/latest/694101-shawn-levy-on-directing-robin-williams-months-before-his-death"
       },
       {
-        "title": "Houthi drone strikes Riyadh landmark as Saudi coalition reports fresh interception",
-        "link": "https://www.geo.tv/latest/694087-houthi-drone-strikes-riyadh-landmark-as-saudi-coalition-reports-fresh-interception"
+        "title": "Denis Villeneuve thinking about Florence Pugh as Bond villain",
+        "link": "https://www.geo.tv/latest/694100-denis-villeneuve-thinking-about-florence-pugh-as-bond-villain"
       }
     ],
     "NDTV": [
       {
-        "title": "Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support",
-        "link": "https://www.ndtv.com/india-news/despite-ideological-differences-pm-modi-thanks-dmk-for-delimitation-support-12426601#publisher=newsstand"
+        "title": "1 Killed, 30 Injured As Bus Carrying Employees Overturns In Telangana",
+        "link": "https://www.ndtv.com/india-news/1-killed-30-injured-as-bus-carrying-employees-overturns-in-telangana-12427201#publisher=newsstand"
       },
       {
-        "title": "Bengaluru Spent Rs 6,028 Crore In 3 Years, But Pothole Menace Continues",
-        "link": "https://www.ndtv.com/india-news/bengaluru-spent-rs-6-028-crore-in-3-years-but-pothole-menace-continues-12426556#publisher=newsstand"
+        "title": "2 Teens Playing Mobile Game On Railway Tracks Hit By Train In UP, Killed",
+        "link": "https://www.ndtv.com/cities/2-teens-playing-mobile-game-on-railway-tracks-hit-by-train-in-up-killed-12426354#publisher=newsstand"
       },
       {
-        "title": "Lalu Yadav Writes To Lok Sabha Speaker Over Voting By MPs On Delimitation",
-        "link": "https://www.ndtv.com/india-news/lalu-yadav-writes-to-lok-sabha-speaker-over-voting-by-mps-on-delimitation-12426514#publisher=newsstand"
+        "title": "Stock Market LIVE Updates, Sensex Today: Sensex Opens Flat Amid Weak Global Cues",
+        "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-7-december-us-iran-war-oil-prices-12427096#publisher=newsstand"
       },
       {
-        "title": "Bengal Cop Found Dead At Home, Mamata Banerjee's Party Alleges \"Cover-Up\"",
-        "link": "https://www.ndtv.com/india-news/bengal-cop-found-dead-at-home-mamata-banerjees-party-alleges-cover-up-12426502#publisher=newsstand"
+        "title": "SUV Rams Bike In Posh Central Delhi Area, 1 Critical. No CCTV Found, Say Cops",
+        "link": "https://www.ndtv.com/india-news/suv-rams-bike-in-posh-central-delhi-area-1-critical-no-cctv-found-say-cops-12427289#publisher=newsstand"
       },
       {
-        "title": "Light Aircraft With 3 Onboard Crashes Into Sea Off Spain, Search Underway",
-        "link": "https://www.ndtv.com/world-news/light-aircraft-with-3-onboard-crashes-into-sea-off-spain-search-underway-12426470#publisher=newsstand"
+        "title": "US Probes Alice Huang For Foreign Agent Crimes As Nvidia Scandal Deepens",
+        "link": "https://www.ndtv.com/world-news/us-probes-alice-huang-for-foreign-agent-crimes-nvidia-jensen-huang-scandal-deepens-12427099#publisher=newsstand"
       }
     ],
     "TheGuardian": [
@@ -202,5 +208,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-06 23:12 UTC"
+  "last_updated": "2026-12-07 04:17 UTC"
 }
