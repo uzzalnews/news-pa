@@ -1,7 +1,17 @@
 {
-  "breaking": [],
+  "breaking": [
+    {
+      "source": "NDTV",
+      "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat Amid Mixed Global Cues",
+      "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-22-december-oil-price-12496893#publisher=newsstand"
+    }
+  ],
   "news": {
     "BBC": [
+      {
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      },
       {
         "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
         "link": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
@@ -11,38 +21,34 @@
         "link": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss"
       },
       {
+        "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+        "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
+      },
+      {
         "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
         "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Listen: Andrew heard in background of 'hostile threat' 999 call",
-        "link": "https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
       }
     ],
     "AlJazeera": [
       {
-        "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss"
+        "title": "Palestinian man saves puppy after Israeli demolition",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss"
       },
       {
-        "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-        "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+        "title": "New York mass shooter convicted of hate crimes, may face death penalty",
+        "link": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss"
       },
       {
-        "title": "Famine threatens South Sudan as millions face worsening hunger",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss"
+        "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+        "link": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss"
       },
       {
-        "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss"
+        "title": "UN Security Council recommends Catherine Pollard as interim chief",
+        "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss"
       },
       {
-        "title": "Manchester United go rock bottom of the Premier League",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss"
+        "title": "SpaceX catches Starship booster, part one of double catch",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss"
       }
     ],
     "Reuters": [],
@@ -70,24 +76,24 @@
     ],
     "Dawn": [
       {
-        "title": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
-        "link": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack"
+        "title": "Pakistan, Oman seek to expand economic ties",
+        "link": "https://www.dawn.com/news/2052976/pakistan-oman-seek-to-expand-economic-ties"
       },
       {
-        "title": "PM Shehbaz, Oman’s sultan hold delegation-level meeting at presidential palace in Muscat",
-        "link": "https://www.dawn.com/news/2052759/pm-shehbaz-omans-sultan-hold-delegation-level-meeting-at-presidential-palace-in-muscat"
+        "title": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
+        "link": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack"
       },
       {
         "title": "Govt cuts diesel price by Re1, keeps petrol rate unchanged",
         "link": "https://www.dawn.com/news/2052830/govt-cuts-diesel-price-by-re1-keeps-petrol-rate-unchanged"
       },
       {
-        "title": "Israeli shells hit UN aid centre sheltering displaced people in Gaza, killing 3",
-        "link": "https://www.dawn.com/news/2052840/israeli-shells-hit-un-aid-centre-sheltering-displaced-people-in-gaza-killing-3"
+        "title": "PPP, JUI-F oppose defence production authority bill in National Assembly",
+        "link": "https://www.dawn.com/news/2052973/ppp-jui-f-oppose-defence-production-authority-bill-in-national-assembly"
       },
       {
-        "title": "OpenAI offers select firms access to powerful internal AI models days after agents 'hold wedding'",
-        "link": "https://www.dawn.com/news/2052848/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-hold-wedding"
+        "title": "Barrick invokes force majeure at Reko Diq",
+        "link": "https://www.dawn.com/news/2052970/barrick-invokes-force-majeure-at-reko-diq"
       }
     ],
     "APNews": [],
@@ -141,42 +147,42 @@
         "link": "https://www.geo.tv/latest/696012-king-charles-looks-stunning-as-he-joins-christmas-carol-singing-at-windsor"
       },
       {
-        "title": "Ben Affleck reveals Netflix's decision about 'Animal' that they backed out of",
-        "link": "https://www.geo.tv/latest/696031-ben-affleck-reveals"
+        "title": "Bridging the Gulf",
+        "link": "https://www.geo.tv/latest/696052-bridging-the-gulf"
       },
       {
-        "title": "Whitney Leavitt answers critics with 'she can't sing' T-shirt",
-        "link": "https://www.geo.tv/latest/696034-whitney-leavitt-answers-critics-with-she-cant-sing-t-shirt"
+        "title": "Mariska Hargitay marks 'Law & Order' creator Dick Wolf's 80th birthday",
+        "link": "https://www.geo.tv/latest/696046-mariska-hargitay-marks-dick-wolfs-80th-visionary-world-builder-friend"
       },
       {
-        "title": "Olivia Rodrigo faces backlash over '60 Minutes' remark on women's rights",
-        "link": "https://www.geo.tv/latest/696029-olivia-rodrigo-faces-backlash-over-60-minutes-remark-on-womens-rights"
+        "title": "Denis Villeneuve calls Robert Pattinson 'a chameleon' as 'Bond 26' nears",
+        "link": "https://www.geo.tv/latest/696044-denis-villeneuve-calls-robert-pattinson-a-chameleon-as-bond-26-nears"
       },
       {
-        "title": "Vanessa Monteiro charged in connection with missing daughter Isla Walsh's suspected death",
-        "link": "https://www.geo.tv/latest/696041-vanessa-monteiro-charged-in-connection-with-missing-daughter-isla-walshs-suspected-death"
+        "title": "Hoda Kotb says best parenting lesson came after leaving 'Today'",
+        "link": "https://www.geo.tv/latest/696047-hoda-kotb-says-best-parenting-lesson-came-after-leaving-today"
       }
     ],
     "NDTV": [
       {
-        "title": "North Korea's Kim Jong Un Vows To Bolster Nuclear Forces",
-        "link": "https://www.ndtv.com/world-news/north-koreas-kim-jong-un-vows-to-bolster-nuclear-forces-12496718#publisher=newsstand"
+        "title": "Tremors Felt For 4-5 Seconds In Karnataka After 4.0 Magnitude Earthquake",
+        "link": "https://www.ndtv.com/karnataka-news/karnataka-earthquake-tremors-felt-for-4-5-seconds-in-karnataka-after-4-0-magnitude-earthquake-12497056#publisher=newsstand"
       },
       {
-        "title": "UN Security Council Picks Top Official As Interim Chief",
-        "link": "https://www.ndtv.com/world-news/un-security-council-picks-top-official-catherine-pollard-as-interim-chief-12496686#publisher=newsstand"
+        "title": "Barabar, Nagarjuni Hills Caves Added To India's Tentative UNESCO Heritage List",
+        "link": "https://www.ndtv.com/india-news/barabar-nagarjuni-hills-caves-added-to-indias-tentative-unesco-heritage-list-12497213#publisher=newsstand"
       },
       {
-        "title": "US Congress Passes Chip Export Restrictions Amid China Concerns",
-        "link": "https://www.ndtv.com/world-news/us-congress-passes-chip-export-restrictions-amid-china-concerns-12496665#publisher=newsstand"
+        "title": "Planning To Buy Home Appliances? January May Bring Price Shock. Here's Why",
+        "link": "https://www.ndtv.com/business-news/planning-to-buy-home-appliances-january-may-bring-price-shock-heres-why-12497225#publisher=newsstand"
       },
       {
-        "title": "SpaceX Launches 16th Starship Rocket Eying First Double-Catch",
-        "link": "https://www.ndtv.com/world-news/spacex-launches-16th-starship-aiming-for-1st-tower-catch-of-entire-vehicle-12496609#publisher=newsstand"
+        "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat Amid Mixed Global Cues",
+        "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-22-december-oil-price-12496893#publisher=newsstand"
       },
       {
-        "title": "US White Supremacist Who Killed 10 Black People Convicted Of Hate Crimes",
-        "link": "https://www.ndtv.com/world-news/us-white-supremacist-payton-gendron-who-killed-10-black-people-in-new-york-convicted-of-hate-crimes-12496568#publisher=newsstand"
+        "title": "Ladakh Hotelier Among 6 Arrested In Himalayan Ibex Poaching Case",
+        "link": "https://www.ndtv.com/india-news/ladakh-hotelier-among-6-arrested-in-himalayan-ibex-poaching-case-12496746#publisher=newsstand"
       }
     ],
     "TheGuardian": [
@@ -202,5 +208,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-21 23:46 UTC"
+  "last_updated": "2026-12-22 04:22 UTC"
 }
