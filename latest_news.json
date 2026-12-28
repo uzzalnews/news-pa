@@ -1,5 +1,11 @@
 {
-  "breaking": [],
+  "breaking": [
+    {
+      "source": "AlJazeera",
+      "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss"
+    }
+  ],
   "news": {
     "BBC": [
       {
@@ -11,38 +17,38 @@
         "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
       },
       {
+        "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+      },
+      {
         "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
         "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
       },
       {
         "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
         "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-        "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
       }
     ],
     "AlJazeera": [
       {
-        "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
-        "link": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss"
+        "title": "Three explosions in Beirut’s southern suburbs",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss"
       },
       {
-        "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss"
+        "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+        "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss"
       },
       {
-        "title": "Serbia’s student-backed Saicic projected to win presidential election",
-        "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
+        "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss"
       },
       {
-        "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-        "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss"
+        "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+        "link": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss"
       },
       {
-        "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-        "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
+        "title": "Third Christmas stampede in Nigeria kills 12",
+        "link": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss"
       }
     ],
     "Reuters": [],
@@ -70,24 +76,24 @@
     ],
     "Dawn": [
       {
+        "title": "Economy better placed to sustain growth: SBP chief",
+        "link": "https://www.dawn.com/news/2054298/economy-better-placed-to-sustain-growth-sbp-chief"
+      },
+      {
+        "title": "Kabul hasn’t pulled out of Pakistan peace talks, says Muttaqi",
+        "link": "https://www.dawn.com/news/2054299/kabul-hasnt-pulled-out-of-pakistan-peace-talks-says-muttaqi"
+      },
+      {
         "title": "'Karachi jugular vein of Sindh': President Zardari breaks silence on ongoing provinces debate",
         "link": "https://www.dawn.com/news/2054154/karachi-jugular-vein-of-sindh-president-zardari-breaks-silence-on-ongoing-provinces-debate"
       },
       {
+        "title": "Regu­latory fram­ework after Discos privatisation proposed",
+        "link": "https://www.dawn.com/news/2054295/regulatory-framework-after-discos-privatisation-proposed"
+      },
+      {
         "title": "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province",
         "link": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province"
-      },
-      {
-        "title": "Chenab in low flood at Punjab headworks after rains, release of water from India",
-        "link": "https://www.dawn.com/news/2054143/chenab-in-low-flood-at-punjab-headworks-after-rains-release-of-water-from-india"
-      },
-      {
-        "title": "Mercury drops to -12ºC in Kalat, -5°C in Quetta as cold winds sweep through Balochistan",
-        "link": "https://www.dawn.com/news/2054179/mercury-drops-to-12oc-in-kalat-5c-in-quetta-as-cold-winds-sweep-through-balochistan"
-      },
-      {
-        "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah commander",
-        "link": "https://www.dawn.com/news/2054168/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-commander"
       }
     ],
     "APNews": [],
@@ -95,6 +101,10 @@
       {
         "title": "Secret Report Found Air Force Was Unprepared for Iran War",
         "link": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
+      },
+      {
+        "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+        "link": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html"
       },
       {
         "title": "Trump Says He Will Not Sign A.I. Chip Bill",
@@ -107,13 +117,13 @@
       {
         "title": "Lawmakers Warn Trump Against Military Action in Cuba",
         "link": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html"
-      },
-      {
-        "title": "The Best Styles Photos of 2026",
-        "link": "https://www.nytimes.com/2026/12/27/style/best-photos-2026-nyt-styles.html"
       }
     ],
     "MiddleEastEye": [
+      {
+        "title": "Trump says he ‘liked’ and ‘signed off on’ killing of Hezbollah commander, report says",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-liked-and-signed-killing-hezbollah-commander-report-says"
+      },
       {
         "title": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
         "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched"
@@ -129,13 +139,13 @@
       {
         "title": "Israeli attacks killed 4,397 killed in Lebanon since last March, report says",
         "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-killed-4397-killed-lebanon-last-march-report-says"
-      },
-      {
-        "title": "Ex-army spokesman named head of communications for Israeli government",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/ex-army-spokesman-named-head-communications-israeli-government"
       }
     ],
     "GeoTV": [
+      {
+        "title": "5.6-magnitude earthquake jolts Lower Dir, Malakand, adjoining areas; no casualties reported",
+        "link": "https://www.geo.tv/latest/696737-56-magnitude-earthquake-jolts-lower-dir-malakand-and-adjoining-areas"
+      },
       {
         "title": "Ariana Grande gives sneak peek into her romantic life with Ricky Alvarez",
         "link": "https://www.geo.tv/latest/696736-ariana-grande-gives-sneak-peek-into-her-romantic-life-with-ricky-alvarez"
@@ -151,32 +161,28 @@
       {
         "title": "Hugh Jackman reveals one of his favourite movies he's ever done",
         "link": "https://www.geo.tv/latest/696729-hugh-jackman-reveals-one-of-his-favourite-movies-hes-ever-done"
-      },
-      {
-        "title": "Asif hits back at Bilawal over sharp rhetoric, says bloodshed cannot solve political problems",
-        "link": "https://www.geo.tv/latest/696728-asif-hits-back-at-bilawal-warns-that-bloodshed-cannot-solve-political-problems"
       }
     ],
     "NDTV": [
       {
-        "title": "Air-Raid Drills, Rocket Launchers: How Cuba Is Preparing For Invasion By US",
-        "link": "https://www.ndtv.com/world-news/air-raid-drills-rocket-launchers-how-cuba-is-preparing-for-us-invasion-12519135#publisher=newsstand"
+        "title": "Sheikh Hasina Lands In Kolkata, Plans To Cross Bangladesh Border On Foot",
+        "link": "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-return-hasina-in-kolkata-awami-league-leaders-plans-to-cross-petrapole-benapole-border-on-foot-12519485#publisher=newsstand"
       },
       {
-        "title": "'Attending Parliament Not An Emergency': High Court Quashes Punjab MP Amritpal Singh's Parole Order",
-        "link": "https://www.ndtv.com/india-news/punjab-and-haryana-hc-quashes-amritpal-singhs-custody-parole-bars-him-from-attending-parliament-session-12519137#publisher=newsstand"
+        "title": "Google Fears AI Could Break Encryption, Adds New Safeguards To Gemini",
+        "link": "https://www.ndtv.com/artificial-intelligence/google-fears-ai-could-break-encryption-adds-new-safeguards-to-gemini-12519481#publisher=newsstand"
       },
       {
-        "title": "BJP Likely To Field Only Tribal MPs For Adivasi Debate On Monday",
-        "link": "https://www.ndtv.com/india-news/bjp-likely-to-field-only-tribal-mps-for-adivasi-debate-on-monday-12519112#publisher=newsstand"
+        "title": "Travancore Devaswom Board President Dies Of Cardiac Arrest At  75",
+        "link": "https://www.ndtv.com/kerala-news/travancore-devaswom-board-president-k-jayakumar-dies-of-cardiac-arrest-at-75-12519177#publisher=newsstand"
       },
       {
-        "title": "PM Modi Calls Chief Secretaries' Meet \"Fruitful\", Lists Roadmap For Viksit Bharat",
-        "link": "https://www.ndtv.com/india-news/pm-modi-calls-chief-secretaries-meet-fruitful-lists-roadmap-for-viksit-bharat-12519066#publisher=newsstand"
+        "title": "SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On?",
+        "link": "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432#publisher=newsstand"
       },
       {
-        "title": "'Murder In Cold Blood Is Not Justice': Rahul Gandhi On Truck Driver's Death In Bengal 'Encounter'",
-        "link": "https://www.ndtv.com/india-news/murder-in-cold-blood-is-not-justice-rahul-on-truck-drivers-death-in-bengal-police-firing-12518978#publisher=newsstand"
+        "title": "Sheikh Hasina Return Live Updates: Sheikh Hasina In Kolkata, Will Attempt Return Via Border",
+        "link": "https://www.ndtv.com/world-news/sheikh-hasina-return-bangladesh-live-updates-awami-league-india-bangladesh-border-dhaka-news-12518197#publisher=newsstand"
       }
     ],
     "TheGuardian": [
@@ -202,5 +208,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-27 23:16 UTC"
+  "last_updated": "2026-12-28 02:56 UTC"
 }
