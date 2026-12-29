@@ -1,5 +1,11 @@
 {
-  "breaking": [],
+  "breaking": [
+    {
+      "source": "NDTV",
+      "title": "Stock Market LIVE Updates, Sensex Today: Sensex Likely To Open Flat, Asian Markets Advance",
+      "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-29-december-us-cuba-oil-price-12524159#publisher=newsstand"
+    }
+  ],
   "news": {
     "BBC": [
       {
@@ -19,30 +25,30 @@
         "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Macron and UN say US strikes on Cuba violated international law",
-        "link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss"
+        "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+        "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
       }
     ],
     "AlJazeera": [
       {
-        "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
-        "link": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss"
+        "title": "At least two dead, several missing in western Germany building collapse",
+        "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
       },
       {
-        "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-        "link": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"
+        "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+        "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss"
       },
       {
-        "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
-        "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss"
+        "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+        "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
       },
       {
-        "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
-        "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss"
+        "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss"
       },
       {
-        "title": "Experts say US strike on Cuba violates domestic and international law",
-        "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss"
+        "title": "What does the US stand to gain from attacking Cuba?",
+        "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss"
       }
     ],
     "Reuters": [],
@@ -68,37 +74,12 @@
         "link": "https://edition.cnn.com/webview/europe/live-news/russia-ukraine-war-news-04-03-23/index.html"
       }
     ],
-    "Dawn": [
-      {
-        "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
-        "link": "https://www.dawn.com/news/2054345/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana"
-      },
-      {
-        "title": "Govt keeps petrol, diesel rates unchanged",
-        "link": "https://www.dawn.com/news/2054376/govt-keeps-petrol-diesel-rates-unchanged"
-      },
-      {
-        "title": "Islamabad CTD to be designated investigating agency in money laundering cases",
-        "link": "https://www.dawn.com/news/2054379/islamabad-ctd-to-be-designated-investigating-agency-in-money-laundering-cases"
-      },
-      {
-        "title": "Committee to Protect Journalists urges Pakistan to allow reopening of Al Jazeera's Islamabad bureau",
-        "link": "https://www.dawn.com/news/2054389/committee-to-protect-journalists-urges-pakistan-to-allow-reopening-of-al-jazeeras-islamabad-bureau"
-      },
-      {
-        "title": "Counter-terrorism assurances must translate into concrete steps, FO says on Afghan minister's remarks",
-        "link": "https://www.dawn.com/news/2054373/counter-terrorism-assurances-must-translate-into-concrete-steps-fo-says-on-afghan-ministers-remarks"
-      }
-    ],
+    "Dawn": [],
     "APNews": [],
     "NYTimes": [
       {
-        "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
-      },
-      {
-        "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
+        "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
+        "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html"
       },
       {
         "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
@@ -109,74 +90,57 @@
         "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
       },
       {
+        "title": "California Storms Bring Heavy Rain, Snow and Winds This Week",
+        "link": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html"
+      },
+      {
         "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
         "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
       }
     ],
     "MiddleEastEye": [
       {
+        "title": "Palestinian detainee hospitalized after stabbing by Israeli soldiers during arrest, local media reports",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-detainee-hospitalized-after-stabbing-israeli-soldiers-during"
+      },
+      {
+        "title": "Trump joins Teddy Roosevelt, CIA and the mafia in the pantheon of Cuba interventionists",
+        "link": "https://www.middleeasteye.net/news/trump-joins-teddy-roosevelt-cia-and-mafia-pantheon-cuba-interventionists"
+      },
+      {
+        "title": "Tanker hit by 'unknown projectile' in Hormuz: UKMTO",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-unknown-projectile-hormuz-ukmto"
+      },
+      {
+        "title": "Israeli soldiers kill 16-year-old Palestinian in West Bank, withhold body",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-kill-16-year-old-palestinian-withhold-body-west-bank"
+      },
+      {
         "title": "Saudi foreign minster discusses regional developments with Syrian, Turkish counterparts",
         "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish"
-      },
-      {
-        "title": "Trump wants to ban US remittances to Somalia",
-        "link": "https://www.middleeasteye.net/news/trump-wants-ban-us-remittances-somalia"
-      },
-      {
-        "title": "US seeks to hold Syria-Israel talks next month, Israeli media reports",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-seeks-hold-syria-israel-talks-next-month-israeli-media-reports"
-      },
-      {
-        "title": "Iranian party holds 'suspicious' meeting with Witkoff, Iranian media reports",
-        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-party-holds-suspicious-meeting-witkoff-iranian-media-reports"
-      },
-      {
-        "title": "'We may go all the way': Trump says Cuba strikes in national interest, 'regime change' possible",
-        "link": "https://www.middleeasteye.net/news/we-may-go-all-way-trump-says-cuba-strikes-us-national-interest-regime-change-possible"
       }
     ],
-    "GeoTV": [
-      {
-        "title": "Nora Muchanic, action news' Trenton correspondent for 31 years, dies",
-        "link": "https://www.geo.tv/latest/696850-nora-muchanic-action-news-trenton-correspondent-for-31-years-dies"
-      },
-      {
-        "title": "Why did Zac Brown, Kendra split 7 months after Greece wedding? See full details",
-        "link": "https://www.geo.tv/latest/696847-why-did-zac-brown-kendra-split-7-months-after-greece-wedding-see-full-details"
-      },
-      {
-        "title": "Cuba and the perils of force without a political design",
-        "link": "https://www.geo.tv/latest/696844-cuba-and-the-perils-of-force-without-a-political-design"
-      },
-      {
-        "title": "Zac Brown's marriage to Kendra Scott comes to an end after just 7 months",
-        "link": "https://www.geo.tv/latest/696842-zac-browns-marriage-to-kendra-scott-comes-to-an-end-after-just-7-months"
-      },
-      {
-        "title": "ECC nods to Rs129bn to clear power sector circular debt, okays Rs1.5bn for Chromebooks",
-        "link": "https://www.geo.tv/latest/696843-ecc-approves-rs129bn-to-help-clear-power-sectors-circular-debt"
-      }
-    ],
+    "GeoTV": [],
     "NDTV": [
       {
-        "title": "\"Focus On French Revolution\": Trump Lashes Out Macron Over Cuba Strikes",
-        "link": "https://www.ndtv.com/world-news/donald-trump-lashes-out-emmanuel-macron-over-cuba-strikes-12523728#publisher=newsstand"
+        "title": "8th Pay Commission: Centre Ends Pensioners' Worry, But There's A Catch",
+        "link": "https://www.ndtv.com/business-news/8th-pay-commission-pension-hike-central-government-pensioners-revised-pension-finance-ministry-clarification-benefits-12524178#publisher=newsstand"
       },
       {
-        "title": "Priyanka Gandhi Faces An Akhilesh Yadav Quip Amid UP Seat Talks Delay",
-        "link": "https://www.ndtv.com/india-news/priyanka-gandhis-6-days-vs-samajwadi-partys-months-in-up-seat-standoff-12523065#publisher=newsstand"
+        "title": "Stock Market LIVE Updates, Sensex Today: Sensex Likely To Open Flat, Asian Markets Advance",
+        "link": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-29-december-us-cuba-oil-price-12524159#publisher=newsstand"
       },
       {
-        "title": "Opinion: Opinion: The Politics Surrounding Sheikh Hasina's Return, BNP's Dilemma, And India's Balancing Act",
-        "link": "https://www.ndtv.com/opinion/the-politics-surrounding-sheikh-hasinas-return-bnps-dilemma-and-indias-balancing-act-12523707#publisher=newsstand"
+        "title": "Was Trump's Cuba Strike Legal? What US Law And UN Charter Say",
+        "link": "https://www.ndtv.com/world-news/us-cuba-tensions-was-president-donald-trumps-cuba-strike-legal-what-us-law-and-un-charter-say-12524170#publisher=newsstand"
       },
       {
-        "title": "Samajwadi Party \"Not Serious\": Congress' Imran Masood On UP Alliance Talks",
-        "link": "https://www.ndtv.com/india-news/samajwadi-party-not-serious-congress-imran-masood-on-up-alliance-talks-12523434#publisher=newsstand"
+        "title": "UK Financial Watchdog Warns People Not To Share Bank Details With AI Agents",
+        "link": "https://www.ndtv.com/world-news/uk-financial-watchdog-warns-people-not-to-share-bank-details-with-ai-agents-12524137#publisher=newsstand"
       },
       {
-        "title": "61 New Polymarket Accounts Bet On US Striking Cuba Before Attack: Report",
-        "link": "https://www.ndtv.com/world-news/61-new-polymarket-accounts-bet-on-us-striking-cuba-before-attack-report-12523692#publisher=newsstand"
+        "title": "'Just Phase One, May Go All The Way': Trump's New Cuba Threat. Havana Replies",
+        "link": "https://www.ndtv.com/world-news/just-phase-one-may-go-all-the-way-trumps-new-cuba-threat-havana-replies-12524132#publisher=newsstand"
       }
     ],
     "TheGuardian": [
@@ -202,5 +166,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-28 21:26 UTC"
+  "last_updated": "2026-12-29 03:54 UTC"
 }
